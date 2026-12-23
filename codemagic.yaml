@@ -1,0 +1,48 @@
+workflows:
+  ios-unsigned-ipa:
+    name: JH Construction — Unsigned iOS IPA
+    max_build_duration: 30
+    instance_type: mac_mini_m2
+    environment:
+      node: 22
+    scripts:
+      - name: Install dependencies
+        script: npm install
+      - name: Prepare web bundle
+        script: npm run prepare:www
+      - name: Generate Capacitor iOS project
+        script: |
+          export LANG=en_US.UTF-8
+          if [ ! -d "ios" ]; then
+            npx cap add ios
+          fi
+          npx cap sync ios
+      - name: Set App Icon from JH Construction logo
+        script: |
+          ICON_DIR="ios/App/App/Assets.xcassets/AppIcon.appiconset"
+          mkdir -p "$ICON_DIR"
+          sips -s format png -z 1024 1024 assets/icon-512.png --out "$ICON_DIR/AppIcon-512@2x.png"
+      - name: Build unsigned iOS app
+        script: |
+          export LANG=en_US.UTF-8
+          xcodebuild \
+            -workspace ios/App/App.xcworkspace \
+            -scheme App \
+            -configuration Release \
+            -sdk iphoneos \
+            -destination 'generic/platform=iOS' \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            clean build
+      - name: Package unsigned IPA
+        script: |
+          APP_PATH="build/Build/Products/Release-iphoneos/App.app"
+          test -d "$APP_PATH"
+          mkdir -p Payload
+          cp -r "$APP_PATH" Payload/App.app
+          zip -r JHConstruction-unsigned.ipa Payload
+          rm -rf Payload
+    artifacts:
+      - JHConstruction-unsigned.ipa
