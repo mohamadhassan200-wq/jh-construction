@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JH Construction — Jaber Hassan Constructions & Sons | صيدا، لبنان</title>
+  <meta
+    name="description"
+    content="JH Construction (Jaber Hassan Constructions & Sons) — شركة بناء وتعهدات وتجارة مواد بناء في صيدا، لبنان. نستعرض مشاريعنا، طريقة العمل الهندسية، ومعايير الجودة."
+  />
+  <meta name="theme-color" content="#15181C" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="JH Construction" />
+
+  <link rel="icon" type="image/png" href="./assets/favicon.png" />
+  <link rel="apple-touch-icon" href="./assets/icon-192.png" />
+  <link rel="manifest" href="./manifest.json" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Tajawal:wght@400;500;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" id="brand-link" aria-label="Jaber Hassan Constructions & Sons Home">
+        <img
+          src="./assets/jh-logo.png"
+          alt="Jaber Hassan Constructions & Sons"
+          class="brand-logo"
+          width="137"
+          height="56"
+        />
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#services" class="nav-link" data-i18n="nav.services">القطاعات</a>
+        <a href="#projects" class="nav-link" data-i18n="nav.projects">المشاريع</a>
+        <a href="#process" class="nav-link" data-i18n="nav.process">طريقة العمل</a>
+        <a href="#quality" class="nav-link" data-i18n="nav.quality">الجودة والسلامة</a>
+        <a href="#contact" class="nav-link" data-i18n="nav.contact">تواصل معنا</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="btn-install"
+          id="pwa-install-btn"
+          hidden
+          data-i18n="actions.install"
+        >
+          تثبيت التطبيق
+        </button>
+
+        <button
+          type="button"
+          class="lang-toggle"
+          id="lang-toggle"
+          aria-label="Switch Language"
+        >
+          <span class="lang-option is-active" data-lang="ar">عربي</span>
+          <span class="lang-sep">/</span>
+          <span class="lang-option" data-lang="en">EN</span>
+        </button>
+
+        <a href="#contact" class="btn btn-primary btn-sm header-cta" data-i18n="actions.quote">
+          اطلب استشارة
+        </a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Toggle Menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav class="mobile-nav" aria-label="Mobile Navigation">
+        <a href="#services" class="mobile-nav-link" data-i18n="nav.services">القطاعات</a>
+        <a href="#projects" class="mobile-nav-link" data-i18n="nav.projects">المشاريع</a>
+        <a href="#process" class="mobile-nav-link" data-i18n="nav.process">طريقة العمل</a>
+        <a href="#quality" class="mobile-nav-link" data-i18n="nav.quality">الجودة والسلامة</a>
+        <a href="#contact" class="mobile-nav-link" data-i18n="nav.contact">تواصل معنا</a>
+        <a href="#contact" class="btn btn-primary mobile-cta" data-i18n="actions.quote">
+          اطلب استشارة
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero" aria-label="Hero">
+      <div class="hero-media">
+        <img
+          src="./assets/hero-building.jpg"
+          alt="JH Construction flagship modern concrete and glass building"
+          class="hero-img"
+        />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container hero-content">
+        <p class="eyebrow eyebrow-light" data-i18n="hero.eyebrow">
+          البناء · التعهدات · تجارة المواد
+        </p>
+        <h1 class="hero-title" data-i18n="hero.title">
+          نبني بدقّة هندسية تدوم وتفوق التوقّعات
+        </h1>
+        <p class="hero-subtitle" data-i18n="hero.subtitle">
+          شركة JH Construction تتولى تنفيذ المشاريع السكنية والتجارية والتعهدات المتكاملة،
+          مدعومةً بسلسلة توريد وتجارة مواد بناء مطابقة لأعلى المواصفات الفنية.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-accent" id="hero-projects-btn" data-i18n="hero.ctaPrimary">
+            استكشف أعمالنا
+          </a>
+          <a href="#process" class="btn btn-outline-light" id="hero-process-btn" data-i18n="hero.ctaSecondary">
+            تعرّف على طريقة العمل
+          </a>
+        </div>
+
+        <div class="hero-metrics" aria-label="Key figures">
+          <div class="metric-item">
+            <span class="metric-value">03</span>
+            <span class="metric-label" data-i18n="metrics.sectors">قطاعات متكاملة</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">05</span>
+            <span class="metric-label" data-i18n="metrics.stages">مراحل ضبط جودة</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">100%</span>
+            <span class="metric-label" data-i18n="metrics.supervision">إشراف هندسي مباشر</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">A+</span>
+            <span class="metric-label" data-i18n="metrics.materials">معايير توريد المواد</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Pillars -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow" data-i18n="services.eyebrow">قطاعات العمل</p>
+          <h2 class="section-title" data-i18n="services.title">
+            ثلاث ركائز مترابطة تضمن جودة التنفيذ من الأساس حتى التسليم
+          </h2>
+          <p class="section-lead" data-i18n="services.lead">
+            الجمع بين التنفيذ الإنشائي، إدارة التعهدات، وتجارة مواد البناء يمنح عملاءنا سيطرة كاملة
+            على الجودة، الجدول الزمني، والتكلفة.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <span class="pillar-index">01</span>
+            <h3 class="pillar-title" data-i18n="services.items.construction.title">البناء والتطوير</h3>
+            <p class="pillar-desc" data-i18n="services.items.construction.desc">
+              تنفيذ المباني السكنية، الفلل الخاصة، والمجمّعات التجارية وفق مخططات إنشائية دقيقة
+              وتفاصيل معمارية متقنة.
+            </p>
+            <ul class="pillar-list">
+              <li data-i18n="services.items.construction.p1">الهياكل الخرسانية والباطون المكشوف</li>
+              <li data-i18n="services.items.construction.p2">أعمال الإكساء والتشطيبات الفاخرة</li>
+              <li data-i18n="services.items.construction.p3">التجديد وإعادة التأهيل الإنشائي</li>
+            </ul>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-index">02</span>
+            <h3 class="pillar-title" data-i18n="services.items.contracting.title">التعهدات العامة</h3>
+            <p class="pillar-desc" data-i18n="services.items.contracting.desc">
+              إدارة شاملة للمشروع بنظام تسليم المفتاح، مع تنسيق الفرق الفنية والمقاولين الفرعيين
+              وتقارير تقدم دورية.
+            </p>
+            <ul class="pillar-list">
+              <li data-i18n="services.items.contracting.p1">إدارة الموقع والجدول الزمني</li>
+              <li data-i18n="services.items.contracting.p2">تنسيق الأعمال الكهروميكانيكية (MEP)</li>
+              <li data-i18n="services.items.contracting.p3">الالتزام التام بالميزانية والعقود</li>
+            </ul>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-index">03</span>
+            <h3 class="pillar-title" data-i18n="services.items.trading.title">تجارة مواد البناء</h3>
+            <p class="pillar-desc" data-i18n="services.items.trading.desc">
+              توريد مباشر لمواد إنشائية ومعمارية منتقاة بعناية لتلبية احتياجات مشاريعنا ومشاريع
+              العملاء والمقاولين.
+            </p>
+            <ul class="pillar-list">
+              <li data-i18n="services.items.trading.p1">الحديد والخرسانة والمواد الإنشائية</li>
+              <li data-i18n="services.items.trading.p2">الأحجار الطبيعية، الرخام، والواجهات</li>
+              <li data-i18n="services.items.trading.p3">مستلزمات التشطيب والعزل المعتمدة</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio / Projects -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-head section-head-split">
+          <div>
+            <p class="eyebrow" data-i18n="projects.eyebrow">معرض الأعمال</p>
+            <h2 class="section-title" data-i18n="projects.title">مشاريع نماذج تُبرز مستوى التنفيذ</h2>
+            <p class="section-note" data-i18n="projects.sampleNote">
+              * نماذج توضيحية قابلة للاستبدال بصور ومعلومات مشاريعكم الفعلية فور تزويدنا بها.
+            </p>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Project Categories">
+            <button
+              type="button"
+              class="filter-btn is-active"
+              data-filter="all"
+              id="filter-all"
+              role="tab"
+              aria-selected="true"
+              data-i18n="projects.filters.all"
+            >
+              الكل
+            </button>
+            <button
+              type="button"
+              class="filter-btn"
+              data-filter="residential"
+              id="filter-residential"
+              role="tab"
+              aria-selected="false"
+              data-i18n="projects.filters.residential"
+            >
+              سكني
+            </button>
+            <button
+              type="button"
+              class="filter-btn"
+              data-filter="commercial"
+              id="filter-commercial"
+              role="tab"
+              aria-selected="false"
+              data-i18n="projects.filters.commercial"
+            >
+              تجاري
+            </button>
+            <button
+              type="button"
+              class="filter-btn"
+              data-filter="contracting"
+              id="filter-contracting"
+              role="tab"
+              aria-selected="false"
+              data-i18n="projects.filters.contracting"
+            >
+              تعهدات
+            </button>
+            <button
+              type="button"
+              class="filter-btn"
+              data-filter="trading"
+              id="filter-trading"
+              role="tab"
+              aria-selected="false"
+              data-i18n="projects.filters.trading"
+            >
+              توريد وتجارة
+            </button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- Engineering Methodology -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow" data-i18n="process.eyebrow">طريقة العمل</p>
+          <h2 class="section-title" data-i18n="process.title">
+            منهجية واضحة من الدراسة الأولية حتى تسليم المشروع
+          </h2>
+          <p class="section-lead" data-i18n="process.lead">
+            اضغط على أي مرحلة للاطلاع على تفاصيل التنفيذ والمخرجات الهندسية ونقاط الفحص المعتمدة.
+          </p>
+        </div>
+
+        <div class="process-layout">
+          <div class="process-tabs" id="process-tabs" role="tablist" aria-label="Methodology Steps"></div>
+          <div class="process-panel" id="process-panel" role="tabpanel" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quality & Safety Standards -->
+    <section class="section section-dark" id="quality">
+      <div class="container quality-grid">
+        <div class="quality-content">
+          <p class="eyebrow eyebrow-light" data-i18n="quality.eyebrow">الجودة والسلامة</p>
+          <h2 class="section-title section-title-light" data-i18n="quality.title">
+            الجودة ليست مرحلة نهائية، بل نظام يُطبَّق يومياً داخل الموقع
+          </h2>
+          <p class="section-lead section-lead-light" data-i18n="quality.lead">
+            نعتمد إجراءات فحص وتوثيق واضحة لكل بند إنشائي ولكل شحنة مواد تدخل المشروع لضمان
+            السلامة والاستدامة على المدى الطويل.
+          </p>
+
+          <div class="standards-list">
+            <div class="standard-item">
+              <span class="standard-num">01</span>
+              <div>
+                <h3 data-i18n="quality.items.testing.title">فحوصات مخبرية وإنشائية</h3>
+                <p data-i18n="quality.items.testing.desc">
+                  اختبارات مقاومة الباطون، فحص عينات الحديد، والتدقيق في سماكة العزل قبل الانتقال
+                  لأي مرحلة جديدة.
+                </p>
+              </div>
+            </div>
+            <div class="standard-item">
+              <span class="standard-num">02</span>
+              <div>
+                <h3 data-i18n="quality.items.traceability.title">مطابقة المواد والمصادر</h3>
+                <p data-i18n="quality.items.traceability.desc">
+                  اعتماد عينات ومواصفات مكتوبة لكل مادة موردة عبر قسم التجارة مع شهادات مطابقة من
+                  الموردين المعتمدين.
+                </p>
+              </div>
+            </div>
+            <div class="standard-item">
+              <span class="standard-num">03</span>
+              <div>
+                <h3 data-i18n="quality.items.safety.title">تنظيم الموقع والسلامة المهنية</h3>
+                <p data-i18n="quality.items.safety.desc">
+                  التزام كامل بمعدات الوقاية، تنظيم مسارات العمل، وتفتيش دوري لمنع الحوادث والحفاظ
+                  على كفاءة الفرق.
+                </p>
+              </div>
+            </div>
+            <div class="standard-item">
+              <span class="standard-num">04</span>
+              <div>
+                <h3 data-i18n="quality.items.reporting.title">تقارير شفافية دورية للعميل</h3>
+                <p data-i18n="quality.items.reporting.desc">
+                  توثيق بالصور ونِسَب الإنجاز ومقارنة التنفيذ الفعلي بالجدول الزمني المتفق عليه.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="quality-media">
+          <img
+            src="./assets/site-inspection.jpg"
+            alt="JH Construction engineers inspecting structural drawings on site"
+            class="quality-img"
+            loading="lazy"
+          />
+          <div class="quality-caption" data-i18n="quality.caption">
+            إشراف هندسي ومراجعة مخططات يومية في موقع التنفيذ
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Materials / Trading Highlight -->
+    <section class="section" id="trading">
+      <div class="container trading-grid">
+        <div class="trading-media">
+          <img
+            src="./assets/trading-materials.jpg"
+            alt="Curated architectural stone, concrete, bronze and steel building materials"
+            class="trading-img"
+            loading="lazy"
+          />
+        </div>
+
+        <div class="trading-content">
+          <p class="eyebrow" data-i18n="trading.eyebrow">قسم التجارة والتوريد</p>
+          <h2 class="section-title" data-i18n="trading.title">
+            اختيار المواد الصحيحة هو الأساس الأول لمتانة أي مشروع
+          </h2>
+          <p class="section-lead" data-i18n="trading.lead">
+            نوفر عبر شبكة موردين موثوقة مجموعة منتقاة من مواد البناء والتشطيبات المعمارية، مع
+            ضبط الجودة عند الاستلام وتوقيت تسليم متناغم مع برنامج العمل في الموقع.
+          </p>
+
+          <div class="materials-spec-grid">
+            <div class="spec-item">
+              <span class="spec-label" data-i18n="trading.specs.s1.label">الإنشاءات</span>
+              <span class="spec-val" data-i18n="trading.specs.s1.val">حديد تسليح، باطون، قوالب ومثبتات</span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-label" data-i18n="trading.specs.s2.label">الواجهات</span>
+              <span class="spec-val" data-i18n="trading.specs.s2.val">حجر طبيعي، ترافرتين، ألمنيوم وزجاج</span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-label" data-i18n="trading.specs.s3.label">التشطيبات</span>
+              <span class="spec-val" data-i18n="trading.specs.s3.val">رخام، سيراميك، دهانات وعوازل معتمدة</span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-label" data-i18n="trading.specs.s4.label">التسليم</span>
+              <span class="spec-val" data-i18n="trading.specs.s4.val">توريد مباشر ومجدول إلى موقع المشروع</span>
+            </div>
+          </div>
+
+          <a href="#contact" class="btn btn-primary" data-i18n="trading.cta">
+            اطلب عرض أسعار مواد
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section-alt" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <p class="eyebrow" data-i18n="contact.eyebrow">تواصل معنا</p>
+          <h2 class="section-title" data-i18n="contact.title">
+            لنتحدّث عن مشروعك القادم
+          </h2>
+          <p class="section-lead" data-i18n="contact.lead">
+            سواء كنت تخطط لمشروع بناء جديد، تعهد متكامل، أو توريد مواد بناء، فريق JH Construction
+            جاهز للاستماع وتقديم دراسة أولية واضحة.
+          </p>
+
+          <div class="contact-cards">
+            <div class="contact-row">
+              <span class="contact-key" data-i18n="contact.phoneLabel">الهاتف / واتساب</span>
+              <a
+                href="https://wa.me/9613104044"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-val contact-link ltr-text"
+                id="contact-whatsapp-link"
+              >+961 3 104 044</a>
+            </div>
+            <div class="contact-row">
+              <span class="contact-key" data-i18n="contact.emailLabel">البريد الإلكتروني</span>
+              <a
+                href="mailto:Jaberhassan2016@outlook.com"
+                class="contact-val contact-link ltr-text"
+                id="contact-email-link"
+              >Jaberhassan2016@outlook.com</a>
+            </div>
+            <div class="contact-row">
+              <span class="contact-key" data-i18n="contact.locationLabel">المقر الرئيسي</span>
+              <span class="contact-val" data-i18n="contact.locationVal">صيدا، لبنان</span>
+            </div>
+            <div class="contact-row">
+              <span class="contact-key" data-i18n="contact.hoursLabel">أوقات العمل</span>
+              <span class="contact-val" data-i18n="contact.hoursVal">الإثنين – السبت | 08:00 – 17:00</span>
+            </div>
+          </div>
+
+          <div class="contact-quick-actions">
+            <a
+              href="https://wa.me/9613104044"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-whatsapp"
+              id="btn-direct-whatsapp"
+              data-i18n="contact.waButton"
+            >
+              تواصل مباشرة عبر واتساب
+            </a>
+            <a
+              href="tel:+9613104044"
+              class="btn btn-outline-dark"
+              id="btn-direct-call"
+              data-i18n="contact.callButton"
+            >
+              اتصال هاتفي
+            </a>
+          </div>
+        </div>
+
+        <form class="inquiry-form" id="inquiry-form" novalidate>
+          <h3 class="form-title" data-i18n="form.title">نموذج طلب استشارة أو عرض سعر</h3>
+
+          <div class="form-row-2">
+            <div class="field">
+              <label for="input-name" data-i18n="form.name">الاسم الكامل</label>
+              <input
+                type="text"
+                id="input-name"
+                name="name"
+                required
+                data-i18n-placeholder="form.namePh"
+                placeholder="مثال: أحمد خوري"
+              />
+            </div>
+            <div class="field">
+              <label for="input-phone" data-i18n="form.phone">رقم الهاتف</label>
+              <input
+                type="tel"
+                id="input-phone"
+                name="phone"
+                required
+                dir="ltr"
+                data-i18n-placeholder="form.phonePh"
+                placeholder="+961 ..."
+              />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="input-email" data-i18n="form.email">البريد الإلكتروني (اختياري)</label>
+            <input
+              type="email"
+              id="input-email"
+              name="email"
+              dir="ltr"
+              data-i18n-placeholder="form.emailPh"
+              placeholder="name@company.com"
+            />
+          </div>
+
+          <div class="field">
+            <label for="input-service" data-i18n="form.service">نوع الخدمة المطلوبة</label>
+            <select id="input-service" name="service">
+              <option value="construction" data-i18n="form.optConstruction">البناء والتطوير</option>
+              <option value="contracting" data-i18n="form.optContracting">التعهدات العامة</option>
+              <option value="trading" data-i18n="form.optTrading">تجارة وتوريد مواد البناء</option>
+              <option value="consultation" data-i18n="form.optConsult">استشارة هندسية أولية</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="input-message" data-i18n="form.message">تفاصيل المشروع</label>
+            <textarea
+              id="input-message"
+              name="message"
+              rows="4"
+              required
+              data-i18n-placeholder="form.messagePh"
+              placeholder="اذكر نبذة مختصرة عن المشروع، الموقع، أو المواد المطلوبة..."
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full" id="submit-inquiry" data-i18n="form.submit">
+            إرسال الطلب
+          </button>
+
+          <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="footer-logo-plate">
+          <img
+            src="./assets/jh-logo.png"
+            alt="Jaber Hassan Constructions & Sons"
+            class="footer-logo"
+            width="118"
+            height="48"
+          />
+        </div>
+        <div>
+          <p class="footer-name">Jaber Hassan Constructions & Sons</p>
+          <p class="footer-sub" data-i18n="footer.sub">البناء والتعهدات وتجارة مواد البناء — صيدا، لبنان</p>
+        </div>
+      </div>
+
+      <nav class="footer-links" aria-label="Footer Links">
+        <a href="#services" data-i18n="nav.services">القطاعات</a>
+        <a href="#projects" data-i18n="nav.projects">المشاريع</a>
+        <a href="#process" data-i18n="nav.process">طريقة العمل</a>
+        <a href="#quality" data-i18n="nav.quality">الجودة والسلامة</a>
+        <a href="#contact" data-i18n="nav.contact">تواصل معنا</a>
+      </nav>
+
+      <p class="footer-copy" data-i18n="footer.copy">
+        © 2026 JH Construction — Jaber Hassan Constructions & Sons. جميع الحقوق محفوظة.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Shortcut -->
+  <a
+    href="https://wa.me/9613104044"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="wa-float"
+    id="wa-float"
+    aria-label="WhatsApp JH Construction"
+    title="WhatsApp: +961 3 104 044"
+  >
+    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true">
+      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.87 9.87 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm5.8 14.08c-.24.68-1.42 1.31-1.95 1.39-.5.08-1.13.11-1.82-.11-.42-.14-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.93-4.37-.14-.19-1.18-1.57-1.18-2.99 0-1.42.75-2.12 1.01-2.41.27-.29.58-.36.77-.36h.56c.18 0 .42-.07.66.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.59.17.29.75 1.24 1.61 2 1.11.99 2.04 1.29 2.33 1.44.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.14.48.22.55.34.07.12.07.7-.17 1.38Z"/>
+    </svg>
+  </a>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop" id="project-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close">×</button>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

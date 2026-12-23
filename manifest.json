@@ -1,0 +1,42 @@
+{
+  "name": "Jaber Hassan Constructions & Sons — JH Construction",
+  "short_name": "JH Construction",
+  "description": "Jaber Hassan Constructions & Sons (Saida, Lebanon) — Construction, Contracting & Building Materials Trading.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F6F5F1",
+  "theme_color": "#15181C",
+  "lang": "ar",
+  "dir": "rtl",
+  "categories": ["business", "productivity"],
+  "icons": [
+    {
+      "src": "./assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Projects / المشاريع",
+      "url": "./index.html#projects"
+    },
+    {
+      "name": "Methodology / طريقة العمل",
+      "url": "./index.html#process"
+    },
+    {
+      "name": "WhatsApp / واتساب",
+      "url": "./index.html#contact"
+    }
+  ]
+}

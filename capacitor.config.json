@@ -1,0 +1,13 @@
+{
+  "appId": "com.jhconstruction.jaberhassan",
+  "appName": "JH Construction",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "backgroundColor": "#F6F5F1",
+  "ios": {
+    "contentInset": "automatic",
+    "backgroundColor": "#F6F5F1",
+    "preferredContentMode": "mobile",
+    "scheme": "JHConstruction"
+  }
+}
